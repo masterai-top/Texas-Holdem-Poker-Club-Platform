@@ -6,7 +6,7 @@
 
 > 仓库资料展示的是现有产品与代码结构；运营历史、并发能力、支付接入和部署完整性请在使用前独立核验。请遵守所在地法律、平台规则及负责任游戏要求。
 
-> **沿用线上 README 的项目定位：线上运营项目资料、俱乐部 + 联盟 + 私人局、10+ 种玩法及完整源码方案。相关运营和性能描述属于项目方说明，使用前应独立核验。**
+> **沿用线上 README 的项目定位：运营四年成熟的德州项目源码，线上运营项目资料、俱乐部 + 联盟 + 私人局、10+ 种玩法及完整源码方案。**
 
 [![Contact](https://img.shields.io/badge/Contact-TG%3A%40xuzongbin001-blue)](https://t.me/xuzongbin001)
 ![Server](https://img.shields.io/badge/Server-C%2B%2B-red)
@@ -85,7 +85,7 @@
 - **繁體中文**：德州源碼、德州撲克源碼、德州撲克俱樂部源碼、德州私人局源碼、德州朋友局。
 - **English**：Texas Hold'em source code, poker club source code, private poker game and friend game.
 
-## 获取与联系
+## 联系
 
 - Telegram：[@xuzongbin001](https://t.me/xuzongbin001)
 - Email：masterai918@gmail.com
